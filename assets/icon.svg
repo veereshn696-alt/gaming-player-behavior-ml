@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Personal website icon">
+  <rect width="512" height="512" rx="92" fill="#14213d"/>
+  <circle cx="366" cy="146" r="78" fill="#d4a017"/>
+  <path fill="#2d6a4f" d="M0 358c80-66 158-96 234-91 94 6 170 70 278 62v183H0z"/>
+  <path fill="#d96c4a" d="M0 408c96-55 184-70 265-44 73 23 138 72 247 54v94H0z"/>
+  <text x="256" y="310" fill="#fff" font-family="Arial, sans-serif" font-size="198" font-weight="900" text-anchor="middle">V</text>
+</svg>

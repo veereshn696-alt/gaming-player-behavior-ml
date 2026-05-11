@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#14213d" />
+    <meta
+      name="description"
+      content="A personal website and installable desktop profile app."
+    />
+    <title>My Personal Website</title>
+    <link rel="manifest" href="manifest.webmanifest?v=11" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=11" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Home">
+        <span class="brand-mark">V</span>
+        <span>My Site</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#files">Files</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-media" aria-hidden="true">
+          <div class="portrait">
+            <span>V.N</span>
+          </div>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">Personal website</p>
+          <h1>Veeresh</h1>
+          <p>
+            I build useful things, learn with curiosity, and care about making
+            my work clear, thoughtful, and easy to trust.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#work">See my work</a>
+            <a class="button ghost" href="mailto:you@example.com">Email me</a>
+            <button class="button folder" id="open-folder-button" type="button">
+              Open folder
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>A little about me</h2>
+        </div>
+        <div class="about-grid">
+          <p>
+            Write a short introduction here: who you are, what you enjoy, what
+            you are learning, and what kind of opportunities or conversations
+            you are open to.
+          </p>
+          <div class="stats" aria-label="Highlights">
+            <div>
+              <strong>0</strong>
+              <span>Projects</span>
+            </div>
+            <div>
+              <strong>0</strong>
+              <span>Skills</span>
+            </div>
+            <div>
+              <strong>2026</strong>
+              <span>Updated</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section work-band" id="work">
+        <div class="section-heading">
+          <p class="eyebrow">Work</p>
+          <h2>Featured projects</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <span class="project-icon">01</span>
+            <h3>Portfolio Website</h3>
+            <p>
+              A personal profile site that can be installed on desktop and used
+              offline after the first visit.
+            </p>
+          </article>
+          <article class="project-card">
+            <span class="project-icon">02</span>
+            <h3>Learning Journal</h3>
+            <p>
+              A place to collect notes, ideas, achievements, and skills you are
+              developing over time.
+            </p>
+          </article>
+          <article class="project-card">
+            <span class="project-icon">03</span>
+            <h3>Future Project</h3>
+            <p>
+              Replace this with something you have built, designed, studied, or
+              want people to know about.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section share-files" id="files">
+        <div class="section-heading">
+          <p class="eyebrow">Local files</p>
+          <h2>Share files with this website</h2>
+        </div>
+        <div class="file-panel">
+          <label class="drop-zone" id="drop-zone" for="file-input">
+            <span>Drop files here from File Explorer</span>
+            <small>or choose files from your computer</small>
+            <input id="file-input" type="file" multiple />
+          </label>
+          <div class="file-actions">
+            <button class="button primary" id="choose-files-button" type="button">
+              Choose files
+            </button>
+            <button class="button folder" id="open-shared-folder-button" type="button">
+              Open shared folder
+            </button>
+          </div>
+          <p class="file-status" id="file-status">No files stored in the database yet.</p>
+          <div class="file-list" id="file-list" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let's connect</h2>
+          <p>
+            Add your real email, LinkedIn, GitHub, Instagram, or any other link
+            where people can reach you.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:veereshn696@example.com">veereshn696@example.com</a>
+          <button id="open-folder-link" type="button">Open website folder</button>
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+          <a href="https://github.com" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Copyright 2026 Veeresh</span>
+      <span>Installable desktop website</span>
+    </footer>
+
+    <script src="app.js?v=11"></script>
+  </body>
+</html>
