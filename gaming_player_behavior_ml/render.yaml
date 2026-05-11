@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: cricket-player-prediction
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python src/web_app.py
+    envVars:
+      - key: HOST
+        value: 0.0.0.0

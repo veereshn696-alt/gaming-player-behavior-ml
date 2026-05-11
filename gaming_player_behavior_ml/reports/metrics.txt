@@ -1,0 +1,30 @@
+Gaming Player Behavior Prediction - Model Report
+=======================================================
+Model used: Built-in Logistic Regression
+Accuracy: 96.60%
+Dataset rows: 5000
+Continue players: 2535
+Churn players: 2465
+
+Confusion Matrix
+True Positive  (quit predicted as quit): 493
+True Negative  (continue predicted as continue): 473
+False Positive (continue predicted as quit): 13
+False Negative (quit predicted as continue): 21
+
+Feature Influence
+- days_since_last_login: 1.2896
+- failed_levels: 1.2310
+- win_rate: -0.9884
+- sessions_per_week: -0.7790
+- level_completion_rate: -0.7709
+- engagement_score: -0.7524
+- rewards_claimed: -0.6707
+- support_tickets: 0.6382
+- avg_session_minutes: -0.5253
+- social_score: -0.3867
+- multiplayer_matches: -0.3860
+- in_game_purchases: -0.3682
+- purchase_value: -0.3052
+- total_playtime_hours: -0.2307
+- ad_views: 0.1826
